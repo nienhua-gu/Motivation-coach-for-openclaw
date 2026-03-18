@@ -4,6 +4,11 @@ A personal state-machine agent that runs daily check-ins, tracks emotional energ
 
 ---
 
+# How to use it
+
+Copy the following prompt to your agent. It should prepare everything automatically.
+
+
 ## Setup
 
 You need four things:
